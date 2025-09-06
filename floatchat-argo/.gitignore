@@ -1,0 +1,59 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+floatchat-argo/backend/.env
+floatchat-argo/frontend.env.example
+floatchat-argo/.env.example
+
+.env.example
+/.env.example
+# IDE
+.vscode/
+.idea/  
+*.swp
+*.swo
+
+# Data files
+data/raw/
+data/processed/
+*.nc
+*.csv
+
+# Logs
+*.log
+
+# Database
+*.sqlite
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+"@ | Out-File -FilePath .gitignore -Encoding UTF8
